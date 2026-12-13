@@ -72,7 +72,7 @@ chạy script ra chuỗi ```you know how to rev now!```.
 
 nối 3 mảnh ghép này lại và nhận điểm thôi~
 
-```W1{hihi_haha_you_solved_it_do_you_find_reverse_funny??}```
+**W1{hihi_haha_you_solved_it_do_you_find_reverse_funny??}**
 
 ### takeaway
 
