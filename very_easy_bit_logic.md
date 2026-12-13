@@ -29,7 +29,7 @@ thay vì invert thủ công từng phép toán bit thì mình nhận thấy bài
 def mba_xor_3 (a1: int, a2: int) -> int:
     return a2 & (~a1 & 255) | ((~a2 & 255) & a1)  & 255
 
-MASTER_KEY = [0x13, 0x37, 0x42, 0x69]
+MASTER_KEY = [19, 55, 66, 105]
 
 def quantum(a1: int, a2) -> int:
     a2 = (a2 & 0x7F) - (a2 & 0x80)
@@ -42,10 +42,10 @@ def quantum(a1: int, a2) -> int:
 passwrd = []
 
 expected = [
-    0x44, 0x06, 0x39, 0x25, 0x66, 0x5A, 0x2B, 0x07,
-    0x7C, 0x42, 0x31, 0x36, 0x67, 0x40, 0x2B, 0x05,
-    0x7A, 0x50, 0x2A, 0x1D, 0x4C, 0x41, 0x23, 0x05,
-    0x76, 0x59, 0x36, 0x00, 0x7D, 0x52, 0x3F
+    68, 6, 57, 37, 102, 90, 43, 7,
+    124, 66, 49, 54, 103, 64, 43, 5,
+    122, 80, 42, 29, 76, 65, 35, 5,
+    118, 89, 54, 0, 125, 82, 63,
 ]
 
 for i in range(len(expected)):
