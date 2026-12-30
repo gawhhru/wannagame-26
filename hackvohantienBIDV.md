@@ -20,8 +20,8 @@ dùng jadx để đọc file java, xem qua class `Checker` trong `com.ctf.easyap
 
 1. kiểm tra chuỗi input phải bắt đầu bằng `W1{`, kết thúc bằng `}` và có tổng độ dài đúng bằng `21`
 2. cắt phần ruột bên trong (dài `17` ký tự) làm hai đoạn:
-+ 8 ký tự đầu (`checkPart1`):** từng ký tự đem XOR với `KEY = "droid"` (lặp theo `i % KEY.length()`) rồi so sánh với mảng `ENC`
-+ 9 ký tự sau (`checkPart2`):** đảo ngược chuỗi bằng `StringBuilder(str).reverse()`, encode base64 (flag `2`) rồi so sánh với giá trị của `R.string.secret`
++ 8 ký tự đầu (`checkPart1`): từng ký tự đem XOR với `KEY = "droid"` (lặp theo `i % KEY.length()`) rồi so sánh với mảng `ENC`
++ 9 ký tự sau (`checkPart2`): đảo ngược chuỗi bằng `StringBuilder(str).reverse()`, encode base64 (flag `2`) rồi so sánh với giá trị của `R.string.secret`
 
 lúc tìm giá trị của `R.string.secret` mình cũng hơi loay hoay xíu vì chưa quen làm việc với resource của bài `.apk` trên jadx, nhìn trong code chỉ thấy gọi `context.getString(R.string.secret)` chứ chưa thấy chuỗi gốc nằm ở đâu. 
 
@@ -63,4 +63,4 @@ chạy script và ta thu được flag: **W1{3z_1nf1n1t3_m0n3y}**
 
 ### takeaway
 
-mình định mở file bằng ***jadx-gui** để đọc mã nguồn java cho dễ, nhưng chạy lên mới nhớ máy chưa cài **JDK** nên bị báo thiếu môi trường java ngay lúc mở tool :( ai cũng là newbie lần đầu thử sức với file .apk thì nhớ để ý nhen! 
+mình định mở file bằng **jadx-gui** để đọc mã nguồn java cho dễ, nhưng chạy lên mới nhớ máy chưa cài **JDK** nên bị báo thiếu môi trường java ngay lúc mở tool :( ai cũng là newbie lần đầu thử sức với file .apk thì nhớ để ý nhen! 
